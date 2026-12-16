@@ -11,7 +11,7 @@
 
 // ========== TELEGRAM BOT SETTINGS — EDIT THESE ==========
 // توکن ربات را از BotFather اینجا قرار بده
-const TELEGRAM_BOT_TOKEN = "224721607:AAEz8Ov-H92wkd-Vuigzba4419YEnQZWFmI";
+const TELEGRAM_BOT_TOKEN = "345057796:AAGMJqav9INXWL3djRbuuq1i6Gr-qbSlUN8";
 // آیدی عددی ادمین‌ها را داخل آرایه قرار بده؛ مثال: [123456789, 987654321]
 const TELEGRAM_ADMIN_IDS = [123648747];
 // ========================================================
